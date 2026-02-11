@@ -1,190 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="cs">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Filmy</title>
+        <style>
+            table {
+                border-collapse: collapse;
+                width: 100%;
+            }
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Filmy</title>
-    <style>
-        table {
-            border-collapse: collapse;
-            width: 100%;
-        }
+            table,
+            th,
+            td {
+                border: 1px solid black;
+                padding: 8px;
+                text-align: left;
+            }
 
-        table, th, td {
-            border: 1px solid black;
-            padding: 8px;
-            text-align: left;
-        }
+            th {
+                background-color: #f2f2f2;
+            }
+        </style>
+    </head>
 
-        th {
-            background-color: #f2f2f2;
-        }
-    </style>
-</head>
+    <body>
+        <h2>Movies</h2>
 
-<body>
+        <table>
+            <thead>
+                <tr>
+                    <th>Suggester</th>
+                    <th>Movie pick</th>
+                    <th>Název filmu</th>
+                    <th>Režisér</th>
+                    <th>Hrají</th>
+                    <th>Rok vydání</th>
+                    <th>Hodnocení na ČSFD</th>
+                    <th>Moje hodnocení</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- 1. film -->
+                <tr>
+                    <td>Albert Jablons</td>
+                    <td>
+                        <img
+                            height="300px"
+                            src="https://image.pmgstatic.com/cache/resized/w420/files/images/film/posters/166/313/166313694_26ebe2.jpg"
+                            alt="Top Gun 2"
+                        />
+                    </td>
+                    <td>Top Gun: Maverick</td>
+                    <td>Joseph Kosinski</td>
+                    <td>Tom Cruise, Miles Teller, Jennifer Connelly</td>
+                    <td>2022</td>
+                    <td>86%</td>
+                    <td>10/10</td>
+                </tr>
 
-    <h2>Tabulka filmů</h2>
+                <tr>
+                    <td>Albert Jablonsky</td>
+                    <td>
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/en/3/3b/Pulp_Fiction_%281994%29_poster.jpg"
+                            alt="Pulp Fiction"
+                            height="300px"
+                        />
+                    </td>
+                    <td>Pulp Fiction</td>
+                    <td>Quentin Tarantino</td>
+                    <td>John Travolta, Uma Thurman</td>
+                    <td>1994</td>
+                    <td>94%</td>
+                    <td>8.9/10</td>
+                </tr>
 
-    <table>
-        <thead>
-            <tr>
-                <th>Jméno studenta</th>
-                <th>Obrázek filmu</th>
-                <th>Název filmu</th>
-                <th>Režisér</th>
-                <th>Hrají</th>
-                <th>Rok vydání</th>
-                <th>Hodnocení na ČSFD</th>
-                <th>Moje hodnocení</th>
-            </tr>
-        </thead>
-        <tbody>
-            <!-- 1. film -->
-            <tr>
-                <td>Albert Jablons</td>
-                <td><img src="shawshank_redemption.jpg" alt="The Shawshank Redemption" width="100"></td>
-                <td>The Shawshank Redemption</td>
-                <td>Frank Darabont</td>
-                <td>Tim Robbins, Morgan Freeman</td>
-                <td>1994</td>
-                <td>91%</td>
-                <td>9.3/10</td>
-            </tr>
-            
-            <tr>
-                <td>Albert Jablonsky</td>
-                <td><img src="pulp_fiction.jpg" alt="Pulp Fiction" width="100"></td>
-                <td>Pulp Fiction</td>
-                <td>Quentin Tarantino</td>
-                <td>John Travolta, Uma Thurman</td>
-                <td>1994</td>
-                <td>94%</td>
-                <td>8.9/10</td>
-            </tr>
-            
-            <tr>
-                <td>Albert Jablonsky</td>
-                <td><img src="dark_knight.jpg" alt="The Dark Knight" width="100"></td>
-                <td>The Dark Knight</td>
-                <td>Christopher Nolan</td>
-                <td>Christian Bale, Heath Ledger</td>
-                <td>2008</td>
-                <td>94%</td>
-                <td>9/10</td>
-            </tr>
-            
-            <tr>
-                <td>Albert Jablonsky</td>
-                <td><img src="forrest_gump.jpg" alt="Forrest Gump" width="100"></td>
-                <td>Forrest Gump</td>
-                <td>Robert Zemeckis</td>
-                <td>Tom Hanks, Robin Wright</td>
-                <td>1994</td>
-                <td>72%</td>
-                <td>8.8/10</td>
-            </tr>
-            
-            <tr>
-                <td>Albert Jablonsky</td>
-                <td><img src="inception.jpg" alt="Inception" width="100"></td>
-                <td>Inception</td>
-                <td>Christopher Nolan</td>
-                <td>Leonardo DiCaprio, Ellen Page</td>
-                <td>2010</td>
-                <td>87%</td>
-                <td>8.8/10</td>
-            </tr>
-               <tr>
-                <td>Erik Diegel </td>
-                <td><img src="shawshank_redemption.jpg" alt="The Shawshank Redemption" width="100"></td>
-                <td>Matrix</td>
-                <td>Frank Darabont</td>
-                <td>Tim Robbins, Morgan Freeman</td>
-                <td>1994</td>
-                <td>91%</td>
-                <td>9.3/10</td>
-            </tr>
-               <tr>
-                <td>Erik Diegel</td>
-                <td><img src="shawshank_redemption.jpg" alt="The Shawshank Redemption" width="100"></td>
-                <td>Lord of the rings</td>
-                <td>Frank Darabont</td>
-                <td>Tim Robbins, Morgan Freeman</td>
-                <td>1994</td>
-                <td>91%</td>
-                <td>9.3/10</td>
-            </tr>
-               <tr>
-                <td>Erik Diegel</td>
-                <td><img src="shawshank_redemption.jpg" alt="The Shawshank Redemption" width="100"></td>
-                <td>Hobbit</td>
-                <td>Frank Darabont</td>
-                <td>Tim Robbins, Morgan Freeman</td>
-                <td>1994</td>
-                <td>91%</td>
-                <td>9.3/10</td>
-            </tr>
-            <tr>
-                <td>Frank Darabont</td>
-                <td><img src="shawshank_redemption.jpg" alt="The Shawshank Redemption" width="100"></td>
-                <td>Pelíšky</td>
-                <td>Frank Darabont</td>
-                <td>Tim Robbins, Morgan Freeman</td>
-                <td>1994</td>
-                <td>91%</td>
-                <td>9.3/10</td>
-            </tr>
-            
-            <tr>
-                <td>Quentin Tarantino</td>
-                <td><img src="pulp_fiction.jpg" alt="Pulp Fiction" width="100"></td>
-                <td>Na západní frontě klid</td>
-                <td>Quentin Tarantino</td>
-                <td>John Travolta, Uma Thurman</td>
-                <td>1994</td>
-                <td>94%</td>
-                <td>8.9/10</td>
-            </tr>
-            
-            <tr>
-                <td>Christopher Nolan</td>
-                <td><img src="dark_knight.jpg" alt="The Dark Knight" width="100"></td>
-                <td>Občanský průkaz</td>
-                <td>Christopher Nolan</td>
-                <td>Christian Bale, Heath Ledger</td>
-                <td>2008</td>
-                <td>94%</td>
-                <td>9/10</td>
-            </tr>
-            
-            <tr>
-                <td>Robert Zemeckis</td>
-                <td><img src="forrest_gump.jpg" alt="Forrest Gump" width="100"></td>
-                <td>James Bond</td>
-                <td>Robert Zemeckis</td>
-                <td>Tom Hanks, Robin Wright</td>
-                <td>1994</td>
-                <td>72%</td>
-                <td>8.8/10</td>
-            </tr>
-            
-            <tr>
-                <td>Christopher Nolan</td>
-                <td><img src="inception.jpg" alt="Inception" width="100"></td>
-                <td>Interstellar</td>
-                <td>Christopher Nolan</td>
-                <td>Leonardo DiCaprio, Ellen Page</td>
-                <td>2010</td>
-                <td>87%</td>
-                <td>8.8/10</td>
-            </tr>
-            <!-- ... -->
-            <!-- Pro další filmy stačí kopírovat a vkládat bloky podobné těmto dvěma příkladům. -->
-        </tbody>
-    </table>
-
-</body>
-
+                <tr>
+                    <td>Albert Jablonsky</td>
+                    <td>
+                        <img
+                            src="https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_FMjpg_UX1000_.jpg"
+                            alt="Inception"
+                            height="300px"
+                        />
+                    </td>
+                    <td>Inception</td>
+                    <td>Christopher Nolan</td>
+                    <td>Leonardo DiCaprio, Ellen Page</td>
+                    <td>2010</td>
+                    <td>87%</td>
+                    <td>8.8/10</td>
+                </tr>
+                <tr>
+                    <td>Albert Jablonsky</td>
+                    <td>
+                        <img
+                            src="https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                            alt="Matrix"
+                            height="300px"
+                        />
+                    </td>
+                    <td>Matrix</td>
+                    <td>Lilly Wachowski, Lana Wachowski</td>
+                    <td>Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss</td>
+                    <td>1999</td>
+                    <td>90%</td>
+                    <td>9.3/10</td>
+                </tr>
+                <tr>
+                    <td>Albert Jablonsky</td>
+                    <td>
+                        <img
+                            src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimage.pmgstatic.com%2Fcache%2Fresized%2Fw663%2Ffiles%2Fimages%2Ffilm%2Fposters%2F159%2F502%2F159502361_f4e974.jpg&f=1&nofb=1&ipt=e37d029e1d94d7efa05cfa1c6aea5806aa03cec7f7229f2e25a8ced0ce529156"
+                            alt="Nedotknutelni"
+                            height="300px"
+                        />
+                    </td>
+                    <td>Nedotknutelní</td>
+                    <td>Eric Toledano, Olivier Nakache, Colin Budds</td>
+                    <td>François Cluzet, Omar Sy, Anne Le Ny</td>
+                    <td>2011</td>
+                    <td>91%</td>
+                    <td>10/10</td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
 </html>
